@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.unittesting.LineSegmentAnalyzerTest" tests="1" skipped="0" failures="1" errors="0" timestamp="2026-01-06T19:02:19.975Z" hostname="ANASTASIYA" time="0.002">
+  <properties/>
+  <testcase name="initializationError" classname="com.example.unittesting.LineSegmentAnalyzerTest" time="0.002">
+    <failure message="org.junit.platform.commons.PreconditionViolationException: Configuration error: You must configure at least one set of arguments for this @ParameterizedTest" type="org.junit.platform.commons.PreconditionViolationException">org.junit.platform.commons.PreconditionViolationException: Configuration error: You must configure at least one set of arguments for this @ParameterizedTest
+	at java.base@17.0.15/java.util.stream.AbstractPipeline.close(AbstractPipeline.java:323)
+	at java.base@17.0.15/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base@17.0.15/java.util.ArrayList.forEach(ArrayList.java:1511)
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
